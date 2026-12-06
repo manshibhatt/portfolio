@@ -25,7 +25,7 @@ const Projects = () => {
 },
         { 
   title: 'Learning Journal', 
-  desc: '' 
+  desc: '' ,
   tech: ['Next','Typescript'],
   github: 'https://github.com/manshibhatt/learning-journal',
   link: 'https://learning-journal-i.vercel.app/'
