@@ -2,6 +2,13 @@ import { Github, ExternalLink, FolderGit2 } from 'lucide-react';
 
 const Projects = () => {
   const projects = [
+            { 
+  title: 'Learning Journal', 
+  desc: 'A personal learning journal to document daily learnings, organize important concepts, and revisit saved notes for quick revision. Helps track learning progress and build a habit of continuous learning.' ,
+  tech: ['Next','Typescript'],
+  github: 'https://github.com/manshibhatt/learning-journal',
+  link: 'https://learning-journal-i.vercel.app/'
+},
     { 
       title: 'Promote', 
       desc: 'MERN stack web app enabling users to explore and search business posts with advanced filters. Features business profile creation, post management, and real-time messaging using Socket.IO.', 
@@ -16,20 +23,7 @@ const Projects = () => {
     //   github: 'https://github.com/manshibhatt/story-generator',
     //   link: 'https://story-generator-1-irqa.onrender.com'
     // },
-    { 
-  title: 'PeopleOS', 
-  desc: 'Full-stack employee management platform with role-based access control for Admins and Employees, featuring JWT authentication, attendance tracking, leave request approval workflows, and automated email notifications.', 
-  tech: ['Spring Boot', 'Java', 'React', 'MySQL'],
-  github: 'https://github.com/manshibhatt/employee-management',
-  link: 'https://employee-management-lilac-theta.vercel.app'
-},
-        { 
-  title: 'Learning Journal', 
-  desc: '' ,
-  tech: ['Next','Typescript'],
-  github: 'https://github.com/manshibhatt/learning-journal',
-  link: 'https://learning-journal-i.vercel.app/'
-}
+
   ];
 
   return (
