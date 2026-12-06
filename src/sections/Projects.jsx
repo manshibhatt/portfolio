@@ -9,6 +9,13 @@ const Projects = () => {
   github: 'https://github.com/manshibhatt/learning-journal',
   link: 'https://learning-journal-i.vercel.app/'
 },
+        { 
+  title: 'PeopleOS', 
+  desc: 'Full-stack employee management platform with role-based access control for Admins and Employees, featuring JWT authentication, attendance tracking, leave request approval workflows, and automated email notifications.', 
+  tech: ['Spring Boot', 'Java', 'React', 'MySQL'],
+  github: 'https://github.com/manshibhatt/employee-management',
+  link: 'https://employee-management-lilac-theta.vercel.app'
+},
     { 
       title: 'Promote', 
       desc: 'MERN stack web app enabling users to explore and search business posts with advanced filters. Features business profile creation, post management, and real-time messaging using Socket.IO.', 
