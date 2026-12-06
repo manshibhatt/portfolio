@@ -22,6 +22,13 @@ const Projects = () => {
   tech: ['Spring Boot', 'Java', 'React', 'MySQL'],
   github: 'https://github.com/manshibhatt/employee-management',
   link: 'https://employee-management-lilac-theta.vercel.app'
+},
+        { 
+  title: 'Learning Journal', 
+  desc: '' 
+  tech: ['Next','Typescript'],
+  github: 'https://github.com/manshibhatt/learning-journal',
+  link: 'https://learning-journal-i.vercel.app/'
 }
   ];
 
