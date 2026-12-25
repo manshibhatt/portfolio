@@ -18,15 +18,6 @@ const savePreference = (enabled) => {
   }
 };
 
-const getGreeting = (date) => {
-  const month = date.getMonth();
-  const day = date.getDate();
-  if (month === 11 && day <= 25) return 'Merry Christmas & Happy New Year';
-  if (month === 11) return `Happy New Year ${date.getFullYear() + 1}`;
-  if (month === 0 && day <= 15) return `Happy New Year ${date.getFullYear()}`;
-  return null;
-};
-
 // The theme is only offered from December to February, so it never looks out of date.
 export const useWinterTheme = () => {
   const [today] = useState(() => new Date());
@@ -40,5 +31,5 @@ export const useWinterTheme = () => {
     setEnabled(!enabled);
   };
 
-  return { inSeason, isWinter, greeting: isWinter ? getGreeting(today) : null, toggle };
+  return { inSeason, isWinter, toggle };
 };

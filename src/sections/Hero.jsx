@@ -1,11 +1,10 @@
-const Hero = ({ greeting }) => {
+const Hero = () => {
   return (
     <section id="hero" style={{ justifyContent: 'center', alignItems: 'flex-start' }}>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'flex-start', width: '100%' }}>
         
         {/* Text Content */}
         <div className="glass" style={{ padding: '3rem', maxWidth: '650px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-          {greeting && <p className="winter-greeting">{greeting}</p>}
           <h1 style={{ fontSize: '4rem', marginBottom: '1rem', background: 'linear-gradient(to right, #fff, #a0a0b0)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
             Manshi Bhatt<br />
             <span style={{ fontSize: '2.5rem', color: 'var(--accent)', WebkitTextFillColor: 'initial', background: 'none' }}>

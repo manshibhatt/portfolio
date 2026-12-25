@@ -12,7 +12,7 @@ import { useWinterTheme } from './winter/useWinterTheme';
 import './winter/winter.css';
 
 function App() {
-  const { inSeason, isWinter, greeting, toggle } = useWinterTheme();
+  const { inSeason, isWinter, toggle } = useWinterTheme();
 
   return (
     <div className={isWinter ? 'winter' : undefined}>
@@ -21,7 +21,7 @@ function App() {
         {isWinter ? <Snowfall /> : <Scene />}
       </div>
       <main className="content">
-        <Hero greeting={greeting} />
+        <Hero />
         <About />
         <Projects />
         <Achievements />
